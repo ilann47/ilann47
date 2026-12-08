@@ -25,20 +25,20 @@ Weekly coding activity automatically tracked by WakaTime.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 November 2026 - To: 06 December 2026
+From: 01 December 2026 - To: 07 December 2026
 
-Total Time: 45 hrs 55 mins
+Total Time: 44 hrs 51 mins
 
-Other         15 hrs 53 mins   █████████░░░░░░░░░░░░░░░░    34.59 %
-TypeScript    6 hrs 56 mins    ████░░░░░░░░░░░░░░░░░░░░░    15.12 %
-Java          6 hrs 26 mins    ████░░░░░░░░░░░░░░░░░░░░░    14.04 %
-Python        2 hrs 45 mins    ██░░░░░░░░░░░░░░░░░░░░░░░     6.00 %
-Ruby          2 hrs 44 mins    █░░░░░░░░░░░░░░░░░░░░░░░░     5.98 %
-Markdown      2 hrs 8 mins     █░░░░░░░░░░░░░░░░░░░░░░░░     4.65 %
-JavaScript    2 hrs 1 mins     █░░░░░░░░░░░░░░░░░░░░░░░░     4.39 %
-Text          1 hrs 18 mins    █░░░░░░░░░░░░░░░░░░░░░░░░     2.83 %
-Image (png)   1 hrs 14 mins    █░░░░░░░░░░░░░░░░░░░░░░░░     2.71 %
-PowerShell    0 hrs 57 mins    █░░░░░░░░░░░░░░░░░░░░░░░░     2.09 %
+Other         14 hrs 0 mins    ████████░░░░░░░░░░░░░░░░░    31.23 %
+TypeScript    6 hrs 30 mins    ████░░░░░░░░░░░░░░░░░░░░░    14.52 %
+Java          6 hrs 1 mins     ███░░░░░░░░░░░░░░░░░░░░░░    13.44 %
+Ruby          3 hrs 8 mins     ██░░░░░░░░░░░░░░░░░░░░░░░     7.00 %
+Python        2 hrs 50 mins    ██░░░░░░░░░░░░░░░░░░░░░░░     6.35 %
+Markdown      2 hrs 9 mins     █░░░░░░░░░░░░░░░░░░░░░░░░     4.81 %
+Image (png)   1 hrs 56 mins    █░░░░░░░░░░░░░░░░░░░░░░░░     4.31 %
+JavaScript    1 hrs 43 mins    █░░░░░░░░░░░░░░░░░░░░░░░░     3.86 %
+Text          1 hrs 31 mins    █░░░░░░░░░░░░░░░░░░░░░░░░     3.41 %
+HTML          0 hrs 58 mins    █░░░░░░░░░░░░░░░░░░░░░░░░     2.16 %
 ```
 
 <!--END_SECTION:waka-->
