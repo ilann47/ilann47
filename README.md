@@ -25,13 +25,12 @@ Weekly coding activity automatically tracked by WakaTime.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 December 2026 - To: 24 December 2026
+From: 19 December 2026 - To: 25 December 2026
 
-Total Time: 1 hrs 48 mins
+Total Time: 1 hrs 35 mins
 
-Markdown   1 hrs 33 mins    █████████████████████░░░░    85.85 %
-Python     0 hrs 8 mins     ██░░░░░░░░░░░░░░░░░░░░░░░     7.71 %
-Other      0 hrs 7 mins     ██░░░░░░░░░░░░░░░░░░░░░░░     6.45 %
+Markdown   1 hrs 31 mins    ████████████████████████░    95.35 %
+Other      0 hrs 4 mins     █░░░░░░░░░░░░░░░░░░░░░░░░     4.65 %
 ```
 
 <!--END_SECTION:waka-->
